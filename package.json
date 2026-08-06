@@ -1,0 +1,7 @@
+{
+  "name": "printing-rfids",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-page tool for printing RFID labels by job number",
+  "type": "module"
+}
